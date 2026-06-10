@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid wp14">
+  <w:body>
+    <w:sdt>
+      <w:sdtPr>
+        <w:rPr>
+          <w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi"/>
+          <w:caps/>
+          <w:kern w:val="2"/>
+          <w:sz w:val="24"/>
+        </w:rPr>
+        <w:id w:val="26823250"/>
+        <w:docPartObj>
+          <w:docPartGallery w:val="Cover Pages"/>
+          <w:docPartUnique/>
+        </w:docPartObj>
+      </w:sdtPr>
+      <w:sdtEndPr>
+        <w:rPr>
+          <w:rFonts w:asciiTheme="minorHAnsi" w:eastAsiaTheme="minorEastAsia" w:hAnsiTheme="minorHAnsi" w:cstheme="minorBidi"/>
+          <w:b/>
+          <w:bCs/>
+          <w:caps w:val="0"/>
+        </w:rPr>
+      </w:sdtEndPr>
+      <w:sdtContent>
+        <w:tbl>
+          <w:tblPr>
+            <w:tblW w:w="5000" w:type="pct"/>
+            <w:jc w:val="center"/>
+            <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+          </w:tblPr>
+          <w:tblGrid>
+            <w:gridCol w:w="8522"/>
+          </w:tblGrid>
+          <w:tr w:rsidR="00F0036C">
+            <w:trPr>
+              <w:trHeight w:val="2880"/>
+              <w:jc w:val="center"/>
+            </w:trPr>
+            <w:sdt>
+              <w:sdtPr>
+                <w:rPr>
+                  <w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi"/>
+                  <w:caps/>
+                  <w:kern w:val="2"/>
+                  <w:sz w:val="24"/>
+                </w:rPr>
+                <w:alias w:val="公司"/>
+                <w:id w:val="15524243"/>
+                <w:dataBinding w:prefixMappings="xmlns:ns0='http://schemas.openxmlformats.org/officeDocument/2006/extended-properties'" w:xpath="/ns0:Properties[1]/ns0:Company[1]" w:storeItemID="{6668398D-A668-4E3E-A5EB-62B293D839F1}"/>
+                <w:text/>
+              </w:sdtPr>
+              <w:sdtEndPr>
+                <w:rPr>
+                  <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體" w:hint="eastAsia"/>
+                  <w:kern w:val="0"/>
+                  <w:sz w:val="22"/>
+                </w:rPr>
+              </w:sdtEndPr>
+              <w:sdtContent>
+                <w:tc>
+                  <w:tcPr>
+                    <w:tcW w:w="5000" w:type="pct"/>
+                  </w:tcPr>
+                  <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C">
+                    <w:pPr>
+                      <w:pStyle w:val="a7"/>
+                      <w:jc w:val="center"/>
+                      <w:rPr>
+                        <w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi"/>
+                        <w:caps/>
+                      </w:rPr>
+                    </w:pPr>
+                    <w:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體" w:cstheme="majorBidi" w:hint="eastAsia"/>
+                        <w:caps/>
+                      </w:rPr>
+                      <w:t>機器視覺作業報告</w:t>
+                    </w:r>
+                  </w:p>
+                </w:tc>
+              </w:sdtContent>
+            </w:sdt>
+          </w:tr>
+          <w:tr w:rsidR="00F0036C">
+            <w:trPr>
+              <w:trHeight w:val="1440"/>
+              <w:jc w:val="center"/>
+            </w:trPr>
+            <w:sdt>
+              <w:sdtPr>
+                <w:rPr>
+                  <w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi"/>
+                  <w:sz w:val="80"/>
+                  <w:szCs w:val="80"/>
+                </w:rPr>
+                <w:alias w:val="標題"/>
+                <w:id w:val="15524250"/>
+                <w:dataBinding w:prefixMappings="xmlns:ns0='http://schemas.openxmlformats.org/package/2006/metadata/core-properties' xmlns:ns1='http://purl.org/dc/elements/1.1/'" w:xpath="/ns0:coreProperties[1]/ns1:title[1]" w:storeItemID="{6C3C8BC8-F283-45AE-878A-BAB7291924A1}"/>
+                <w:text/>
+              </w:sdtPr>
+              <w:sdtEndPr/>
+              <w:sdtContent>
+                <w:tc>
+                  <w:tcPr>
+                    <w:tcW w:w="5000" w:type="pct"/>
+                    <w:tcBorders>
+                      <w:bottom w:val="single" w:sz="4" w:space="0" w:color="4F81BD" w:themeColor="accent1"/>
+                    </w:tcBorders>
+                    <w:vAlign w:val="center"/>
+                  </w:tcPr>
+                  <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C" w:rsidP="00B972E9">
+                    <w:pPr>
+                      <w:pStyle w:val="a7"/>
+                      <w:jc w:val="center"/>
+                      <w:rPr>
+                        <w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi"/>
+                        <w:sz w:val="80"/>
+                        <w:szCs w:val="80"/>
+                      </w:rPr>
+                    </w:pPr>
+                    <w:r>
+                      <w:rPr>
+                        <w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi" w:hint="eastAsia"/>
+                        <w:sz w:val="80"/>
+                        <w:szCs w:val="80"/>
+                      </w:rPr>
+                      <w:t>題目</w:t>
+                    </w:r>
+                  </w:p>
+                </w:tc>
+              </w:sdtContent>
+            </w:sdt>
+          </w:tr>
+          <w:tr w:rsidR="00F0036C">
+            <w:trPr>
+              <w:trHeight w:val="720"/>
+              <w:jc w:val="center"/>
+            </w:trPr>
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="5000" w:type="pct"/>
+                <w:tcBorders>
+                  <w:top w:val="single" w:sz="4" w:space="0" w:color="4F81BD" w:themeColor="accent1"/>
+                </w:tcBorders>
+                <w:vAlign w:val="center"/>
+              </w:tcPr>
+              <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C">
+                <w:pPr>
+                  <w:pStyle w:val="a7"/>
+                  <w:jc w:val="center"/>
+                  <w:rPr>
+                    <w:rFonts w:asciiTheme="majorHAnsi" w:eastAsiaTheme="majorEastAsia" w:hAnsiTheme="majorHAnsi" w:cstheme="majorBidi"/>
+                    <w:sz w:val="44"/>
+                    <w:szCs w:val="44"/>
+                  </w:rPr>
+                </w:pPr>
+              </w:p>
+            </w:tc>
+          </w:tr>
+          <w:tr w:rsidR="00F0036C">
+            <w:trPr>
+              <w:trHeight w:val="360"/>
+              <w:jc w:val="center"/>
+            </w:trPr>
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="5000" w:type="pct"/>
+                <w:vAlign w:val="center"/>
+              </w:tcPr>
+              <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C">
+                <w:pPr>
+                  <w:pStyle w:val="a7"/>
+                  <w:jc w:val="center"/>
+                </w:pPr>
+              </w:p>
+            </w:tc>
+          </w:tr>
+          <w:tr w:rsidR="00F0036C">
+            <w:trPr>
+              <w:trHeight w:val="360"/>
+              <w:jc w:val="center"/>
+            </w:trPr>
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="5000" w:type="pct"/>
+                <w:vAlign w:val="center"/>
+              </w:tcPr>
+              <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C" w:rsidP="00B972E9">
+                <w:pPr>
+                  <w:pStyle w:val="a7"/>
+                  <w:jc w:val="center"/>
+                  <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                  </w:rPr>
+                </w:pPr>
+              </w:p>
+              <w:p w:rsidR="00F0036C" w:rsidRPr="00F0036C" w:rsidRDefault="00F0036C" w:rsidP="00F0036C">
+                <w:pPr>
+                  <w:pStyle w:val="a7"/>
+                  <w:ind w:firstLineChars="902" w:firstLine="2165"/>
+                  <w:rPr>
+                    <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/>
+                    <w:bCs/>
+                    <w:sz w:val="24"/>
+                  </w:rPr>
+                </w:pPr>
+                <w:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體" w:hint="eastAsia"/>
+                    <w:bCs/>
+                    <w:sz w:val="24"/>
+                  </w:rPr>
+                  <w:t>姓名:</w:t>
+                </w:r>
+              </w:p>
+              <w:p w:rsidR="00F0036C" w:rsidRPr="00F0036C" w:rsidRDefault="00F0036C" w:rsidP="00F0036C">
+                <w:pPr>
+                  <w:pStyle w:val="a7"/>
+                  <w:ind w:firstLineChars="902" w:firstLine="2165"/>
+                  <w:rPr>
+                    <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/>
+                    <w:bCs/>
+                    <w:sz w:val="24"/>
+                  </w:rPr>
+                </w:pPr>
+                <w:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體" w:hint="eastAsia"/>
+                    <w:bCs/>
+                    <w:sz w:val="24"/>
+                  </w:rPr>
+                  <w:t>學號:</w:t>
+                </w:r>
+              </w:p>
+              <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C" w:rsidP="00F0036C">
+                <w:pPr>
+                  <w:pStyle w:val="a7"/>
+                  <w:ind w:firstLineChars="902" w:firstLine="2165"/>
+                  <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                  </w:rPr>
+                </w:pPr>
+                <w:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體" w:hint="eastAsia"/>
+                    <w:bCs/>
+                    <w:sz w:val="24"/>
+                  </w:rPr>
+                  <w:t>日期:</w:t>
+                </w:r>
+              </w:p>
+            </w:tc>
+          </w:tr>
+          <w:tr w:rsidR="00F0036C">
+            <w:trPr>
+              <w:trHeight w:val="360"/>
+              <w:jc w:val="center"/>
+            </w:trPr>
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="5000" w:type="pct"/>
+                <w:vAlign w:val="center"/>
+              </w:tcPr>
+              <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C">
+                <w:pPr>
+                  <w:pStyle w:val="a7"/>
+                  <w:jc w:val="center"/>
+                  <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                  </w:rPr>
+                </w:pPr>
+              </w:p>
+            </w:tc>
+          </w:tr>
+        </w:tbl>
+        <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C"/>
+        <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C"/>
+        <w:tbl>
+          <w:tblPr>
+            <w:tblpPr w:leftFromText="187" w:rightFromText="187" w:horzAnchor="margin" w:tblpXSpec="center" w:tblpYSpec="bottom"/>
+            <w:tblW w:w="5000" w:type="pct"/>
+            <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+          </w:tblPr>
+          <w:tblGrid>
+            <w:gridCol w:w="8522"/>
+          </w:tblGrid>
+          <w:tr w:rsidR="00F0036C">
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="5000" w:type="pct"/>
+              </w:tcPr>
+              <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C">
+                <w:pPr>
+                  <w:pStyle w:val="a7"/>
+                </w:pPr>
+              </w:p>
+            </w:tc>
+          </w:tr>
+        </w:tbl>
+        <w:p w:rsidR="00F0036C" w:rsidRDefault="00F0036C"/>
+        <w:p w:rsidR="00B972E9" w:rsidRDefault="00F0036C">
+          <w:pPr>
+            <w:widowControl/>
+            <w:rPr>
+              <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r>
+            <w:rPr>
+              <w:b/>
+              <w:bCs/>
+            </w:rPr>
+            <w:br w:type="page"/>
+          </w:r>
+        </w:p>
+      </w:sdtContent>
+    </w:sdt>
+    <w:p w:rsidR="00B972E9" w:rsidRDefault="00B972E9" w:rsidP="00B972E9">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:lastRenderedPageBreak/>
+        <w:t>方法</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:pStyle w:val="2"/></w:pPr><w:r><w:rPr><w:rFonts w:hint="eastAsia"/></w:rPr><w:t>演算法概述</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>本作業使用 Keras 實作 Unsharp Masking 影像銳化技術。其核心公式為：</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/><w:b/><w:bCs/></w:rPr><w:t>output = input + k × (input - gaussian_blur(input))</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>其中 gaussian_blur 使用 5×5 的高斯卷積核進行模糊，k 為銳化強度參數。input - gaussian_blur(input) 代表高頻細節（邊緣資訊），乘以 k 放大後加回原圖即可達到銳化效果。k 越大銳化越強，但也會放大雜訊。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"/><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:pStyle w:val="2"/></w:pPr><w:r><w:rPr><w:rFonts w:hint="eastAsia"/></w:rPr><w:t>高斯核的產生</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>使用 NumPy 產生 5×5 高斯核，sigma=1.0，並正規化使總和為 1：</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">def gaussian_kernel_2d(size=5, sigma=1.0):</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    k = size // 2</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    ax = np.arange(-k, k + 1, dtype=np.float32)</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    xx, yy = np.meshgrid(ax, ax)</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    kernel = np.exp(-(xx**2 + yy**2) / (2.0 * sigma**2))</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    return kernel / kernel.sum()</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>此核值以自訂 initializer 函式注入 Conv2D 層，設定 model.trainable = False 確保權重固定不訓練。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"/><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:pStyle w:val="2"/></w:pPr><w:r><w:rPr><w:rFonts w:hint="eastAsia"/></w:rPr><w:t>Version 1：RGB 各 Channel 分別銳化</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>Version 1 使用 DepthwiseConv2D 對 R、G、B 三個 channel 各自套用高斯模糊。Depthwise 卷積的特性是每個 channel 獨立與自己的 kernel 做卷積，互不影響。模型建構的關鍵程式如下：</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">def build_model():</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    ins = keras.layers.Input(shape=(None,None,3), name="Input")</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    k   = keras.layers.Input(shape=(1,), name="k")</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    x1  = keras.layers.DepthwiseConv2D((5,5),</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">              depthwise_initializer=depthwise_gaussian_initializer,</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">              use_bias=False, padding="same", name="GaussianBlur")(ins)</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    outs = ins + k * (ins - x1)</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    model = keras.Model(inputs=[ins,k], outputs=outs, name="Version1")</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>DepthwiseConv2D 的 kernel shape 為 (5, 5, 3, 1)，代表 3 個 channel 各有一份 5×5 的高斯核。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"/><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:pStyle w:val="2"/></w:pPr><w:r><w:rPr><w:rFonts w:hint="eastAsia"/></w:rPr><w:t>Version 2：YUV 色彩空間銳化</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>Version 2 的流程為：RGB → YUV → 對 Y channel 做銳化 → YUV → RGB。色彩空間轉換使用 1×1 的 Conv2D 實現矩陣乘法，採用 BT.601 標準轉換矩陣。模型建構的關鍵程式如下：</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">def build_model():</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    ins = keras.layers.Input(shape=(None,None,3), name="Input")</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    k   = keras.layers.Input(shape=(1,), name="k")</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    # RGB to YUV (1x1 Conv2D = matrix multiply per pixel)</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    yuv = keras.layers.Conv2D(3, (1,1),</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">              kernel_initializer=rgb2yuv_initializer, ...)(ins)</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    # Gaussian blur only on Y channel</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    y_blur = keras.layers.Conv2D(1, (5,5),</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">              kernel_initializer=gaussian_initializer, ...)(yuv[...,:1])</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    # Unsharp masking on Y, keep U/V unchanged</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    yuv_enhanced = Concatenate()(</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">        [yuv[...,:1] + (yuv[...,:1] - y_blur) * k, yuv[...,1:]])</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    # YUV to RGB</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">    outs = keras.layers.Conv2D(3, (1,1),</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Consolas" w:eastAsia="標楷體" w:hAnsi="Consolas"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">              kernel_initializer=yuv2rgb_initializer, ...)(yuv_enhanced)</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>此版本只對亮度（Y）做銳化，色度（U、V）保持不變，因此不會產生色偏，適用於需要保留色彩準確度的場景。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"/>
+    <w:p w:rsidR="00B972E9" w:rsidRPr="00B972E9" w:rsidRDefault="00B972E9" w:rsidP="00B972E9">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>結果</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>以下分別展示 Version 1 與 Version 2 在三張測試影像上、搭配不同 k 值 (k=1, 5, 10) 的銳化結果。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"/><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/><w:b/><w:bCs/></w:rPr><w:t>Version 1 結果（RGB 各 Channel 分別銳化）：</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="5274310" cy="3704179"/><wp:effectExtent l="0" t="0" r="0" b="0"/><wp:docPr id="1" name="v1_grid"/><wp:cNvGraphicFramePr><a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/></wp:cNvGraphicFramePr><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="1" name="v1_grid"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rId12"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="5274310" cy="3704179"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"/><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/><w:b/><w:bCs/></w:rPr><w:t>Version 2 結果（YUV 色彩空間銳化）：</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="5274310" cy="3704179"/><wp:effectExtent l="0" t="0" r="0" b="0"/><wp:docPr id="2" name="v2_grid"/><wp:cNvGraphicFramePr><a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/></wp:cNvGraphicFramePr><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="2" name="v2_grid"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rId13"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="5274310" cy="3704179"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"/><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>從結果可以觀察到：</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>1. k=1 時銳化效果溫和，邊緣細節略有提升，整體自然。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>2. k=5 時銳化明顯，物體輪廓與紋理更加清晰，但開始出現些微雜訊放大。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>3. k=10 時過度銳化，雜訊被大幅放大，產生明顯的人工痕跡（artifact）。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>4. 兩個版本在視覺效果上相似，但 Version 2（YUV）在高 k 值下色彩偏移較 Version 1（RGB）略少，因為 Version 2 僅銳化亮度而不改變色度。</w:t></w:r></w:p>
+    <w:p w:rsidR="00B972E9" w:rsidRPr="00B972E9" w:rsidRDefault="00B972E9" w:rsidP="00B972E9">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>結論</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>本次作業透過 Keras 實作了兩種版本的 Unsharp Masking 影像銳化方法。在實作過程中，學習到以下幾點：</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>1. 了解如何使用 Keras 的 Functional API 建構影像處理網路，並以自訂 initializer 手動設定卷積核權重，不需透過訓練。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>2. 認識 DepthwiseConv2D 與一般 Conv2D 的差異：DepthwiseConv2D 讓每個 channel 獨立運算，適用於需要分別處理各 channel 的場景。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>3. 理解 1×1 Conv2D 可用於實現逐像素的線性變換（如色彩空間轉換），這是深度學習網路中常見的設計技巧。</w:t></w:r></w:p><w:p w:rsidR="00AA0001" w:rsidRDefault="00AA0001"><w:r><w:rPr><w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/></w:rPr><w:t>4. 比較 RGB 直接銳化與 YUV 色彩空間銳化的差異，體會到在 YUV 空間中只處理亮度 channel 可有效避免色偏問題。</w:t></w:r></w:p>
+    <w:p w:rsidR="00B972E9" w:rsidRPr="00B972E9" w:rsidRDefault="00B972E9" w:rsidP="00B972E9">
+      <w:pPr>
+        <w:pStyle w:val="1"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>參考文獻</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00B972E9" w:rsidRPr="00B972E9" w:rsidRDefault="00B972E9">
+      <w:pPr>
+        <w:rPr>
+          <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="標楷體" w:eastAsia="標楷體" w:hAnsi="標楷體" w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>(如果有參考文獻, 請列出)</w:t>
+      </w:r>
+    </w:p>
+    <w:sectPr w:rsidR="00B972E9" w:rsidRPr="00B972E9" w:rsidSect="00B972E9">
+      <w:footerReference w:type="default" r:id="rId9"/>
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/>
+      <w:cols w:space="425"/>
+      <w:titlePg/>
+      <w:docGrid w:type="lines" w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>
